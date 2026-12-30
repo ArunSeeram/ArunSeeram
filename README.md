@@ -4,7 +4,7 @@
 
 **Software Engineer | React · PHP Laravel · Node.js · SQL**
 
-I'm a full stack developer based in Dubai, UAE, currently working at BridgingFX. I focus on CRM projects, including AI chat support for clients and third-party service integration. I also build ERP/POS systems, e-commerce platforms and mobile apps.
+I'm a full stack developer based in Dubai, UAE. I focus on CRM projects, including AI chat support for clients and third-party service integration. I also build ERP/POS systems, e-commerce platforms and mobile apps.
 
 [Portfolio](https://portfolio-mocha-kappa-1vabo1akxa.vercel.app) · [LinkedIn](https://linkedin.com/in/arun-kumar-7432b2250)
 

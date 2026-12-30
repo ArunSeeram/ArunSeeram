@@ -1,3 +1,5 @@
+![Seeram Arun Kumar, Software Engineer in Dubai](banner.png)
+
 # Seeram Arun Kumar
 
 **Software Engineer | React · PHP Laravel · Node.js · SQL**
